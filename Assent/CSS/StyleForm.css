@@ -1,0 +1,112 @@
+body {
+    background-color: rgb(201, 228, 245);
+    color: rgb(4, 4, 90);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    align-items: center;
+    flex:content
+}
+
+header {
+    padding: 10px;
+    margin: auto;
+
+}
+
+#Menu {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+#inicio {
+    display: inline;
+    margin: 40px;
+}
+
+.inicio {
+    font-size: 24px;
+    color: rgb(9, 3, 85);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.inicio:hover {
+    color: rgb(226, 106, 250);
+}
+
+section {
+    background-color: azure;
+    padding: 15px;
+    margin: 80px;
+    border: 0px;
+    display: flex;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    box-shadow: 10px, 10px, 10px, grey
+}
+
+h1 {
+    text-align: center;
+    border-bottom: 1px solid rgb(3, 3, 145);
+    padding: 10px;
+    margin: 50px;
+}
+
+#Logo {
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border-color: rgb(2, 2, 150);
+}
+
+audio {
+    filter: opacity(0.3);
+}
+
+fieldset{
+    margin: auto;
+    flex-direction: row;
+    border: 2px solid rgb(3, 3, 116);
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px grey8;
+}
+
+input{
+    display: table-column;
+    cursor: pointer;
+    border-color: rgb(2, 2, 95);
+    justify-content: center;
+}
+
+input:focus{
+    background-color: rgb(187, 252, 252);
+}
+
+textarea{
+    border: 1px solid rgb(81, 166, 247);
+    border-radius: 10px;
+}
+
+button{
+    background-color: cadetblue;
+    border: 1px solid cadetblue;
+    font-size: medium;
+    color: azure;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(8, 8, 65);
+}
+
+footer{
+    text-align: center;
+    font-size: larger;
+    color: rgb(2, 2, 66);
+    background-color: azure;
+    border: 1px solid lightgray;
+    box-shadow: 15px grey;
+    border-radius: 8px;
+}

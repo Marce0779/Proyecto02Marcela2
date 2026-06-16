@@ -1,0 +1,131 @@
+body {
+    background-color: rgb(201, 228, 245);
+    color: rgb(4, 4, 90);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    align-items: center;
+    flex-direction: row;
+}
+
+header {
+    padding: 10px;
+    margin: auto;
+
+}
+
+#Menu {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+#inicio {
+    display: inline;
+    margin: 40px;
+}
+
+.inicio {
+    font-size: 24px;
+    color: rgb(9, 3, 85);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.inicio:hover {
+    color: rgb(226, 106, 250);
+}
+
+section {
+    background-color: azure;
+    padding: 15px;
+    margin: 80px;
+    border: 0px;
+    display: flex;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    box-shadow: 10px, 10px, 10px, grey
+}
+
+h1 {
+    text-align: center;
+    border-bottom: 1px solid rgb(3, 3, 145);
+    padding: 10px;
+    margin: 50px;
+}
+
+#Logo {
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border-color: rgb(2, 2, 150);
+}
+
+audio {
+    filter: opacity(0.3);
+}
+
+.A {
+    width: 800px;
+    height: 200px;
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+}
+
+.informacion {
+    column-count: 3;
+}
+
+table {
+    width: 100%;
+    margin: auto;
+    border-collapse: collapse;
+    border: 1px solid rgb(1, 1, 88);
+}
+
+th {
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 32px;
+    background-color: rgb(3, 69, 73);
+    color: beige
+}
+
+td {
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+
+}
+
+tr {
+    border: 1px solid lightgrey;
+}
+
+tr:nth-child(even) {
+    background-color: rgb(173, 243, 240);
+}
+
+.requisitos{
+
+    background-color: azure;
+    padding: 15px;
+    margin: 80px;
+    border: 0px;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    box-shadow: 10px, 10px, 10px, grey;
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    font-size: larger;
+    color: rgb(2, 2, 66);
+    background-color: azure;
+    border: 1px solid lightgray;
+    box-shadow: 15px grey;
+    border-radius: 8px;
+}
